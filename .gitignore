@@ -1,0 +1,17 @@
+# Local data (do not publish without verified redistribution permission)
+data/*
+!data/README.md
+
+# Trained checkpoints and generated outputs
+models/
+outputs/
+*.pth
+*.pt
+
+# Python/Jupyter environment files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
